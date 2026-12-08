@@ -37,7 +37,7 @@ lang: cs
       <tr><th scope="row">13. 11.</th><td><a class="lp-session" href="{{ '/files/01lip/p7.html' | relative_url }}" download="p7.html" title="Stáhnout prezentaci o degeneraci a pivotovacích pravidlech (HTML)" aria-label="Přednáška 7: stáhnout prezentaci o degeneraci a pivotovacích pravidlech v HTML">P7</a></td><td class="lp-topics">Degenerace a cyklení, pivotovací pravidla, Kleeho–Mintyho příklad, efektivita a shrnutí simplexového algoritmu.</td><td class="lp-textbook"><a href="{{ '/files/01LIP.pdf' | relative_url }}#nameddest=chapter.6" aria-label="Studijní text: Kap. 6">Kap. 6</a></td><td><span aria-label="Cvičení se nekoná">—</span></td></tr>
       <tr><th scope="row">20. 11.</th><td><span class="lp-session">P8</span></td><td class="lp-topics">Konstrukce duální úlohy, duální proměnné a stínové ceny, slabá a silná dualita.</td><td class="lp-textbook"><a href="{{ '/files/01LIP.pdf' | relative_url }}#nameddest=section.7.1" aria-label="Studijní text: § 7.1">§ 7.1</a>, <a href="{{ '/files/01LIP.pdf' | relative_url }}#nameddest=section.7.2" aria-label="Studijní text: § 7.2">§ 7.2</a> (po větu o silné dualitě)</td><td><span aria-label="Cvičení se nekoná">—</span></td></tr>
       <tr><th scope="row">27. 11.</th><td><a class="lp-session" href="{{ '/files/01lip/p9.pdf' | relative_url }}" title="Prezentace o dualitě a duální simplexové metodě (PDF)" aria-label="Přednáška 9: prezentace o dualitě a duální simplexové metodě (PDF)">P9</a></td><td class="lp-topics">Podmínky komplementarity, důkazy silné duality, Farkasovo lemma, stínové ceny a citlivost na pravé strany, duální simplexová metoda.</td><td class="lp-textbook"><a href="{{ '/files/01LIP.pdf' | relative_url }}#nameddest=subsection.7.2.1" aria-label="Studijní text: § 7.2 od podmínek komplementarity">§ 7.2</a> (od podmínek komplementarity), <a href="{{ '/files/01LIP.pdf' | relative_url }}#nameddest=chapter.8" aria-label="Studijní text: Kap. 8">Kap. 8</a></td><td><span class="lp-session">C5</span></td></tr>
-      <tr><th scope="row">4. 12.</th><td><span class="lp-session">P10</span></td><td class="lp-topics"></td><td class="lp-textbook"></td><td><span class="lp-session">C6</span></td></tr>
+      <tr><th scope="row">4. 12.</th><td><span class="lp-session">P10</span></td><td class="lp-topics">Dopravní problém.</td><td class="lp-textbook"></td><td><span class="lp-session">C6</span></td></tr>
       <tr><th scope="row">11. 12.</th><td><span class="lp-session">P11</span></td><td class="lp-topics"></td><td class="lp-textbook"></td><td><span class="lp-session">C7</span></td></tr>
       <tr><th scope="row">18. 12.</th><td><span class="lp-session">P12</span></td><td class="lp-topics"></td><td class="lp-textbook"></td><td><span class="lp-session">C8</span></td></tr>
     </tbody>
@@ -132,7 +132,7 @@ Osnova cvičení
 
 *Academic year 2026/27, 2+1, course credit and examination; 3 ECTS credits*
 
-[Official course syllabus: Linear Programming (White Book)](https://bilakniha.cvut.cz/en/predmet11339905.html#gsc.tab=0){:target="_blank" rel="noopener"}
+[Official course syllabus: Linear Programming (White Book)](https://bilakniha.cvut.cz/en/predmet8511306.html){:target="_blank" rel="noopener"}
 
 ## Requirements
 
